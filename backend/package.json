@@ -1,0 +1,28 @@
+{
+  "name": "quan-ly-phong-tro-nhom6",
+  "version": "1.0.0",
+  "description": "Dự án hệ thống quản lý phòng trọ (phòng, khách thuê, hợp đồng, chỉ số điện/nước, hóa đơn, thanh toán).",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nguyensy1503/Quan-ly-phong-tro-nhom6.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/nguyensy1503/Quan-ly-phong-tro-nhom6/issues"
+  },
+  "homepage": "https://github.com/nguyensy1503/Quan-ly-phong-tro-nhom6#readme",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cors": "^2.8.6",
+    "express": "^5.3.0",
+    "jsonwebtoken": "^9.0.3",
+    "mysql2": "^3.27.0"
+  }
+}
