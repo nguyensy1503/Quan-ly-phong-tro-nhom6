@@ -10,7 +10,7 @@ router.post("/login", async (req, res) => {
   if (!ten_dang_nhap || !mat_khau)
     return res.status(400).json({ message: "Vui lòng nhập đầy đủ tên đăng nhập và mật khẩu" });
 
-  const [[user]] = await db.query("SELECT * FROM TaiKhoan WHERE ten_dang_nhap = ?", [ten_dang_nhap]);
+  const [[user]] = await db.query("SELECT * FROM taikhoan WHERE ten_dang_nhap = ?", [ten_dang_nhap]);
   if (!user || !(await bcrypt.compare(String(mat_khau), user.mat_khau)))
     return res.status(401).json({ message: "Sai tên đăng nhập hoặc mật khẩu" });
 
@@ -20,7 +20,7 @@ router.post("/login", async (req, res) => {
 
 // GET /api/auth/me
 router.get("/me", kiemTraDangNhap, async (req, res) => {
-  const [[user]] = await db.query("SELECT id, ten_dang_nhap, vai_tro FROM TaiKhoan WHERE id = ?", [req.user.id]);
+  const [[user]] = await db.query("SELECT id, ten_dang_nhap, vai_tro FROM taikhoan WHERE id = ?", [req.user.id]);
   if (!user) return res.status(401).json({ message: "Tài khoản không còn tồn tại" });
   res.json(user);
 });

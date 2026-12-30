@@ -7,6 +7,8 @@ app.use(cors());
 app.use(express.json());
 
 app.use("/api/auth", require("./auth"));
+app.use("/api/phong", require("./phong"));
+app.use("/api/nguoi-thue", require("./nguoiThue"));
 
 // Bắt lỗi chung (Express 5 tự chuyển lỗi của hàm async vào đây)
 app.use((err, req, res, next) => {
