@@ -102,11 +102,214 @@
         }
       },
       "response": []
+    },
+    {
+      "name": "https://effective-space-lamp-pj69gjgw7jvjf9ppx-3000.app.github.dev/api/hop-dong",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{json_web_token_0zqp}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://effective-space-lamp-pj69gjgw7jvjf9ppx-3000.app.github.dev/api/hop-dong",
+          "protocol": "https",
+          "host": [
+            "effective-space-lamp-pj69gjgw7jvjf9ppx-3000",
+            "app",
+            "github",
+            "dev"
+          ],
+          "path": [
+            "api",
+            "hop-dong"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "https://effective-space-lamp-pj69gjgw7jvjf9ppx-3000.app.github.dev/api/chi-so",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{json_web_token_0zqp}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://effective-space-lamp-pj69gjgw7jvjf9ppx-3000.app.github.dev/api/chi-so",
+          "protocol": "https",
+          "host": [
+            "effective-space-lamp-pj69gjgw7jvjf9ppx-3000",
+            "app",
+            "github",
+            "dev"
+          ],
+          "path": [
+            "api",
+            "chi-so"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "https://effective-space-lamp-pj69gjgw7jvjf9ppx-3000.app.github.dev/api/hoa-don",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{json_web_token_0zqp}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://effective-space-lamp-pj69gjgw7jvjf9ppx-3000.app.github.dev/api/hoa-don",
+          "protocol": "https",
+          "host": [
+            "effective-space-lamp-pj69gjgw7jvjf9ppx-3000",
+            "app",
+            "github",
+            "dev"
+          ],
+          "path": [
+            "api",
+            "hoa-don"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "https://effective-space-lamp-pj69gjgw7jvjf9ppx-3000.app.github.dev/api/thanh-toan",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{json_web_token_0zqp}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://effective-space-lamp-pj69gjgw7jvjf9ppx-3000.app.github.dev/api/thanh-toan",
+          "protocol": "https",
+          "host": [
+            "effective-space-lamp-pj69gjgw7jvjf9ppx-3000",
+            "app",
+            "github",
+            "dev"
+          ],
+          "path": [
+            "api",
+            "thanh-toan"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "https://effective-space-lamp-pj69gjgw7jvjf9ppx-3000.app.github.dev/api/cong-no",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{json_web_token_0zqp}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://effective-space-lamp-pj69gjgw7jvjf9ppx-3000.app.github.dev/api/cong-no",
+          "protocol": "https",
+          "host": [
+            "effective-space-lamp-pj69gjgw7jvjf9ppx-3000",
+            "app",
+            "github",
+            "dev"
+          ],
+          "path": [
+            "api",
+            "cong-no"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "https://effective-space-lamp-pj69gjgw7jvjf9ppx-3000.app.github.dev/api/thong-ke/doanh-thu",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{json_web_token_0zqp}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://effective-space-lamp-pj69gjgw7jvjf9ppx-3000.app.github.dev/api/thong-ke/doanh-thu?nam=2026",
+          "protocol": "https",
+          "host": [
+            "effective-space-lamp-pj69gjgw7jvjf9ppx-3000",
+            "app",
+            "github",
+            "dev"
+          ],
+          "path": [
+            "api",
+            "thong-ke",
+            "doanh-thu"
+          ],
+          "query": [
+            {
+              "key": "nam",
+              "value": "2026"
+            }
+          ]
+        }
+      },
+      "response": []
     }
   ],
   "variable": [
     {
       "key": "json_web_token_1a6c",
+      "secret": true
+    },
+    {
+      "key": "json_web_token_0zqp",
       "secret": true
     }
   ]

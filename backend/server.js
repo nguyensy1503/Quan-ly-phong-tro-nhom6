@@ -9,6 +9,12 @@ app.use(express.json());
 app.use("/api/auth", require("./auth"));
 app.use("/api/phong", require("./phong"));
 app.use("/api/nguoi-thue", require("./nguoiThue"));
+app.use("/api/hop-dong", require("./hopDong"));
+app.use("/api/chi-so", require("./chiSo"));
+app.use("/api/hoa-don", require("./hoaDon"));
+app.use("/api/thanh-toan", require("./thanhToan"));
+app.use("/api/cong-no", require("./congNo"));
+app.use("/api/thong-ke", require("./thongKe"));
 
 // Bắt lỗi chung (Express 5 tự chuyển lỗi của hàm async vào đây)
 app.use((err, req, res, next) => {
